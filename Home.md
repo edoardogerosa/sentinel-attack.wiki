@@ -1,6 +1,8 @@
 ## Welcome to the sentinel-attack wiki
 
-This wiki is designed to walk you through setting up Sentinel-ATT&CK in your Azure environment. It's meant to be a lightweight, to the point step-by-step guide.
+This wiki is designed to walk you through setting up Sentinel-ATT&CK in your Azure environment. It's meant to be a lightweight step-by-step guide.
+
+This wiki can also be used as a basic "training boot-camp" to get to know Azure Sentinel and it's features
 
 ## Getting started
 
