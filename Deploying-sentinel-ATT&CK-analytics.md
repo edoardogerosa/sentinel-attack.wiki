@@ -45,7 +45,7 @@ The detection rules in this repository can also be used to conduct one-off threa
 
 ![demo2](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/docs/execute-hunts.gif)
 
-Next, if needed, you should [deploythreat hunting workbooks to your Sentinel workspace](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks).
+Next, if needed, you should [deploy threat hunting workbooks to your Sentinel workspace](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks).
 
 ## ATT&CK coverage report
 ATT&CK coverage reports for the detection rules in this repositoryare available in [SVG](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/docs/sentinel_attack_coverage.svg), [Excel](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/docs/sentinel_attack_coverage.xlsx) and [ATT&CK navigator](https://mitre-attack.github.io/attack-navigator/enterprise/) [JSON format](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/docs/sentinel_attack_coverage.json).
