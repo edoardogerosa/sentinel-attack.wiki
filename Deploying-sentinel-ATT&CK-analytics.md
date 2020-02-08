@@ -37,7 +37,7 @@ Once AZSentinel is installed, the rules in this folder can be automatically impo
 
     Import-AzSentinelAlertRule -WorkspaceName "{workspace_name}" -SettingsFile "sentinel_attack_rules.json"
 
-**Note:** Please ensure that you have first followed the steps in [this documentation](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/guides/Sysmon-onboarding-quickstart.md) before attempting to upload the rules. Additionally please note that you must save the parser function with the name "Sysmon" for the automatic import to work.
+**Note:** Please ensure that you have first followed the steps in [this documentation](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel) before attempting to upload the rules. Additionally please note that you must save the parser function with the name "Sysmon" for the automatic import to work.
 
 ## Execute hunts for specific ATT&CK techniques
 
