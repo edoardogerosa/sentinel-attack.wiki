@@ -20,4 +20,4 @@ Within the [lab folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/mas
 
     **Note:** You can safely ignore the deprecation warnings from terraform
 
-As a next step you should [deploy Sentinel and onboard Sysmon data](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/guides/Sysmon-onboarding-quickstart.md). 
+As a next step you should [deploy Sentinel and onboard Sysmon data](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel). 
