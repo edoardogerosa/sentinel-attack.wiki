@@ -10,7 +10,7 @@ Setting up Sentinel ATT&CK on Azure is quick and simple, the following steps mus
 
 1. [Quickly spin-up a test lab on Azure Sentinel](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sentinel-ATT&CK-test-lab) **(Optional)** 
 2. [Deploy Sentinel and onboard Sysmon data](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel)  
-3. [Install the ATT&CK telemetry dashboard on Azure](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Installing-the-ATT&CK-telemetry-dashboard)
+3. [Install the ATT&CK telemetry dashboard](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Installing-the-ATT&CK-telemetry-dashboard)
 4. [Upload selected Kusto queries into Sentinel analytics](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics) **(Optional)**
-5. [Upload available threat hunting workbooks in Azure](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks) **(Optional)** 
-6. [Upload available threat hunting Jupyter notebooks in Azure](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-Jupyter-hunting-notebooks) **(Optional)** 
+5. [Deploy threat hunting workbooks](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks) **(Optional)** 
+6. [Deploy Jupyter threat hunting notebooks](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-Jupyter-hunting-notebooks) **(Optional)** 
