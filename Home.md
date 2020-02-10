@@ -14,3 +14,7 @@ Setting up Sentinel ATT&CK on Azure is quick and simple, the following steps mus
 4. [Upload selected Kusto queries into Sentinel analytics](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics) **(Optional)**
 5. [Deploy threat hunting workbooks](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks) **(Optional)** 
 6. [Deploy Jupyter threat hunting notebooks](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-Jupyter-hunting-notebooks) **(Optional)** 
+
+## Costs
+
+The monthly cost of running Sentinel-ATT&CK - assuming the above instructions are followed and that the default Terraform variables are used in the deployment script - averages at around ~ $10 per month. The bulk of the monthly costs are generated primarily by virtual machine and storage costs. 
