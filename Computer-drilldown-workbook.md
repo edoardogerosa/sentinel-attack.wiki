@@ -4,7 +4,7 @@ The computer drilldown workbook provides an overview of all indicators for the s
 
 The Computer drilldown workbook displays the following information:
 - Punchcard graph depicting all ATT&CK technique indicators per hour
-- Drilldown grids listing listing Sysmon activity matching ATT&CK techniques for the selected host covering:
+- Drilldown grids listing Sysmon activity matching ATT&CK techniques for the selected host covering:
     - Process create activity
     - Process access activity
     - File create activity
