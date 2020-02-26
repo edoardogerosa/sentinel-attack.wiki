@@ -8,7 +8,7 @@ It is recommended to read the [official Microsoft documentation](https://docs.mi
 The [hunting/workbooks folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/workbooks) contains eight threat hunting workbooks built to replicate the structure of [Olaf Hartong's](https://github.com/olafhartong) Splunk [ThreatHunting App](https://splunkbase.splunk.com/app/4305/).
 
 The current release contains the following drilldown workbooks:
-- Trigger overview workbook
+- [Trigger overview workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Trigger-overview-workbook)
 - Computer drilldown workbook
 - File create drilldown workbook
 - Network connection drilldown workbook
