@@ -9,4 +9,4 @@ The File create drilldown workbook displays the following tables:
 - Drilldown grid listing top file create activity by process
 - Grid listing raw sysmon file create logs within the specified timespan
 
-A higher definition picture of the Computer drilldown workbook can be found [here](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/computer_drilldown.PNG).
+A higher definition picture of the File create drilldown workbook can be found [here](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/computer_drilldown.PNG).
