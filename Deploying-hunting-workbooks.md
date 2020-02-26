@@ -11,8 +11,8 @@ The current release contains the following drilldown workbooks:
 - [Trigger overview workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Trigger-overview-workbook)
 - [Computer drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Computer-drilldown-workbook)
 - [File create drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/File-create-drilldown-workbook)
-- Network connection drilldown workbook
-- Pipe name drilldown workbook
+- [Network connection drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Network-connection-drilldown-workbook)
+- [Pipe name drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Pipe-name-drilldown-workbook)
 - Process guid drilldown workbook
 - ATT&CK drilldown workbook
 - User drilldown workbook
