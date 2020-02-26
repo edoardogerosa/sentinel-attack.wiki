@@ -1,4 +1,4 @@
-The File create drilldown workbook provides an overview of all Sysmon file create indicators within the specified timespan.
+The File create drilldown workbook provides an overview of all Sysmon file create (Event ID 11) indicators within the specified timespan.
 
 ![alt text](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/file_create_drilldown.PNG)
 
