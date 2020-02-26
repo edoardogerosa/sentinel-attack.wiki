@@ -9,4 +9,4 @@ The Pipe name drilldown workbook displays the following tables:
 - Grid listing and focusing specifically on pipe connect triggers within the specified timespan
 - Grid listing raw Sysmon pipe create and connect events
 
-A higher definition picture of the Pipe neame connection drilldown workbook can be found [here](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/pipe_name_drilldown.PNG).
+A higher definition picture of the Pipe name connection drilldown workbook can be found [here](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/pipe_name_drilldown.PNG).
