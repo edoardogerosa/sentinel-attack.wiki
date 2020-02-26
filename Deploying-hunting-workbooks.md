@@ -14,7 +14,7 @@ The current release contains the following drilldown workbooks:
 - [Network connection drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Network-connection-drilldown-workbook)
 - [Pipe name drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Pipe-name-drilldown-workbook)
 - [Process guid drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Process-GUID-drilldown-workbook)
-- ATT&CK drilldown workbook
+- [ATT&CK drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/ATT&CK-drilldown-workbook)
 - User drilldown workbook
 
 ### To deploy the included hunting workbooks follow the below steps:
