@@ -21,7 +21,7 @@ The current release contains the following drilldown workbooks:
 1. Sign into your [Azure portal](https://portal.azure.com)
 2. Head to the Sentinel blade and then click on workbooks under the Threat Management menu
 3. Download the [ATT&CK trigger overview](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/hunting/workbooks/trigger_overview.json) provided
-4. (Applicable only to the trigger overview workbook) Change the {Subscription_Id}, {Resource_group} and {Workspace_name} in the JSON and insert those reflecting your environment
+4. (**Applicable only to the trigger overview workbook**) Change the {Subscription_Id}, {Resource_group} and {Workspace_name} in the JSON and insert those reflecting your environment
 5. Click Add Workbooks
 6. Click the edit button
 7. Click on the advanced editor button "</>"
