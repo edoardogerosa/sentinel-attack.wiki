@@ -39,4 +39,4 @@ The terraform script provisions:
 
     ```terraform deploy --var-file="variables.tfvars"```
 
-As a next step you should [deploy Sentinel and onboard Sysmon data](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel). 
+As a next step you should [onboard Sysmon data into Sentinel](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel). 
