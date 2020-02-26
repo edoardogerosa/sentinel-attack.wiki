@@ -9,8 +9,8 @@ The [hunting/workbooks folder](https://github.com/BlueTeamLabs/sentinel-attack/t
 
 The current release contains the following drilldown workbooks:
 - [Trigger overview workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Trigger-overview-workbook)
-- Computer drilldown workbook
-- File create drilldown workbook
+- [Computer drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Computer-drilldown-workbook)
+- [File create drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/File-create-drilldown-workbook)
 - Network connection drilldown workbook
 - Pipe name drilldown workbook
 - Process guid drilldown workbook
