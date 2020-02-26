@@ -1,4 +1,4 @@
-The Network connection drilldown workbook provides insights into Sysmon network connection (EventID 3) indicators within the specified timespan.
+The Network connection drilldown workbook provides insights into Sysmon network connection (Event ID 3) indicators within the specified timespan.
 
 ![alt text](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/network_drilldown.PNG)
 
