@@ -5,20 +5,29 @@ It is recommended to read the [official Microsoft documentation](https://docs.mi
 
 ## Overview
 
-The [hunting/workbooks folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/workbooks) contains an Azure workbook that provides an overview of ATT&CK triggers within a selected time range. More dashboards will be added in the coming months to replicate, as much as feasible, the behaviour of [Olaf Hartong's](https://github.com/olafhartong) Splunk [ThreatHunting App](https://splunkbase.splunk.com/app/4305/).
+The [hunting/workbooks folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/workbooks) contains eight threat hunting workbooks built to replicate the structure of [Olaf Hartong's](https://github.com/olafhartong) Splunk [ThreatHunting App](https://splunkbase.splunk.com/app/4305/).
+
+The current release contains the following drilldown workbooks:
+- Trigger overview workbook
+- Computer drilldown workbook
+- File create drilldown workbook
+- Network connection drilldown workbook
+- Pipe name drilldown workbook
+- Process guid drilldown workbook
+- ATT&CK drilldown workbook
+- User drilldown workbook
 
 ### To deploy the included hunting workbooks follow the below steps:
 1. Sign into your [Azure portal](https://portal.azure.com)
-2. Activate workbook preview in Azure by typing https://portal.azure.com/?feature.workbooks=true in your URL bar
-3. Head to the Sentinel blade and then click on workbooks under the Threat Management menu
-4. Download the [ATT&CK trigger overview](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/hunting/workbooks/trigger_overview.json) provided
-5. Change the {Subscription_Id}, {Resource_group} and {Workspace_name} in the JSON and insert those reflecting your environment
-6. Click Add Workbooks
-7. Click the edit button
-8. Click on the advanced editor button "</>"
-9. Within the Gallery Template type copy-paste the workbook json
-10. Click Apply
-11. Click on the Save button
+2. Head to the Sentinel blade and then click on workbooks under the Threat Management menu
+3. Download the [ATT&CK trigger overview](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/hunting/workbooks/trigger_overview.json) provided
+4. (Applicable only to the trigger overview workbook) Change the {Subscription_Id}, {Resource_group} and {Workspace_name} in the JSON and insert those reflecting your environment
+5. Click Add Workbooks
+6. Click the edit button
+7. Click on the advanced editor button "</>"
+8. Within the Gallery Template type copy-paste the workbook json
+9. Click Apply
+10. Click on the Save button
 
 A GIF outlining the process above can be seen at the link below:
 
