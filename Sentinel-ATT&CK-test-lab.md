@@ -19,23 +19,27 @@ The terraform script provisions:
     - To define workstation and server accounts
     - To define workstation and server names, vm sizes and image configurations
 
-3. Run the following command:
+3. Add administrator password, lab domain and lab netbios name to your [create-ad.ps1](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/files/create-ad.ps1) script
+
+4. Add administrator username, password and lab domain to the [install-utilities.ps1](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/files/install-utilities.ps1) script
+
+5. Run the following command:
 
     ```terraform init```
 
-4. Run the following command:
+6. Run the following command:
 
     ```terraform apply --var-file="variables.tfvars"```
 
     **Note:** You can safely ignore the deprecation warnings from terraform
 
-5. After deployment, if you intend to keep the lab running for a sustained period of time, you should run the following two clean-up commands:
+7. After deployment, if you intend to keep the lab running for a sustained period of time, you should run the following two clean-up commands:
     
     ```terraform destroy -target azurerm_storage_blob.utilsblob```
 
     ```terraform destroy -target azurerm_storage_blob.adblob```
 
-6. The lab can be destroyed at any moment by running the following command:
+8. The lab can be destroyed at any moment by running the following command:
 
     ```terraform deploy --var-file="variables.tfvars"```
 
