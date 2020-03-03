@@ -18,7 +18,7 @@ The current release contains the following drilldown workbooks:
 - [User drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/User-drilldown-workbook)
 
 ### To deploy the included hunting workbooks follow the below steps:
-**Required:**First make sure you have [configured the required whitelisting functions]() in your Sentinel environment and that you understand how to use Sentinel-ATT&CK whitelists
+**Required:** First make sure you have [configured the required whitelisting functions]() in your Sentinel environment and that you understand how to use Sentinel-ATT&CK whitelists
 1. Sign into your [Azure portal](https://portal.azure.com)
 2. Head to the Sentinel blade and then click on workbooks under the Threat Management menu
 3. Download the [ATT&CK trigger overview](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/hunting/workbooks/trigger_overview.json) provided
