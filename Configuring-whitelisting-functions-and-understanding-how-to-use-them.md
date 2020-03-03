@@ -44,7 +44,14 @@ Once all of the installation steps above have been completed you will be able to
 
 Sentinel-ATT&CK provides 10 whitelists, modelled against Sysmon events, for you to filter legitimate processes. The whitelists are:
 
-* DNS whitelist
-* File access whitelist
-File create whitelist
-Image load whitelist
+* DNS whitelist - to exclude legitimate Sysmon Event ID 22 activity
+* File create whitelist - to exclude legitimate Sysmon Event ID 9 activity
+* File create whitelist - to exclude legitimate Sysmon Event ID 11 activity
+* Image load whitelist - to exclude legitimate Sysmon Event ID 7 activity
+* Network whitelist - to exclude legitimate Sysmon Event ID 3 activity
+* Pipe whitelist - to exclude legitimate Sysmon Event ID 17 & 18 activity
+* Process access whitelist - to exclude legitimate Sysmon Event ID 10 activity
+* Process create whitelist - to exclude legitimate Sysmon Event ID 1 activity
+* Registry whitelist - to exclude legitimate Sysmon Event ID 13 and 12 activity
+* Remote thread whitelist - to exclude legitimate Sysmon Event ID 8 activity
+
