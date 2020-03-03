@@ -1,5 +1,5 @@
 ### Whitelisting overview
-Sentinel-ATT&CK comes bundled with a Sysmon whitelisting solution. Out of the box Sysmon generated large amounts of noise and Sentinel_ATT&CK whitelists provide an effective solution to exclude legitimate processes from query results.
+Sentinel-ATT&CK comes bundled with a Sysmon whitelisting solution. Out of the box Sysmon generated large amounts of noise and Sentinel-ATT&CK whitelists provide an effective solution to exclude legitimate processes from query results.
 
 Sentinel-ATT&CK's whitelisting solution relies on two components:
 
