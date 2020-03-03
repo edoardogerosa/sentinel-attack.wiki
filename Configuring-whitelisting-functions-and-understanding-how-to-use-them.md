@@ -55,3 +55,4 @@ Sentinel-ATT&CK provides 10 whitelists, modelled against Sysmon events, for you 
 * Registry whitelist - to exclude legitimate Sysmon Event ID 13 and 12 activity
 * Remote thread whitelist - to exclude legitimate Sysmon Event ID 8 activity
 
+To whitelist legitimate processes you simply have to fill in the CSV fields as indicated by the included headers. CSV whitelist files can be edited directly within the Azure Blob Storage pane or, better, maintained as offline files and periodically re-uploaded to the relevant Azure Storage blobs. With the exception of the **process create whitelist**, you can directly copy-paste legitimate Sysmon activity data from Kusto results tables into the applicable CSV whitelist.  
