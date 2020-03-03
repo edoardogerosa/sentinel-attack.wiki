@@ -5,7 +5,7 @@ Within the [lab folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/mas
 The terraform script provisions:
 - An Azure Sentinel instance
 - A Windows 10 virtual machine (PC1)
-- An Windows Server 2012 Active Directory domain controller (DC1)
+- A Windows Server 2012 Active Directory domain controller (DC1)
 - Post-deployment scripts to install and configure sysmon on PC1
 - Post-deployment scripts to install and configure Active Directory on DC1
 
