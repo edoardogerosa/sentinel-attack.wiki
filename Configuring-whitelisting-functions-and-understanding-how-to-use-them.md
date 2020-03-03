@@ -55,4 +55,14 @@ Sentinel-ATT&CK provides 10 whitelists, modelled against Sysmon events, for you 
 * Registry whitelist - to exclude legitimate Sysmon Event ID 13 and 12 activity
 * Remote thread whitelist - to exclude legitimate Sysmon Event ID 8 activity
 
-To whitelist legitimate processes you simply have to fill in the CSV fields as indicated by the included headers. CSV whitelist files can be edited directly within the Azure Blob Storage pane or, better, maintained as offline files and periodically re-uploaded to the relevant Azure Storage blobs. With the exception of the **process create whitelist**, you can directly copy-paste legitimate Sysmon activity data from Kusto results tables into the applicable CSV whitelist.  
+To whitelist legitimate processes you simply have to fill in the CSV fields as indicated by the included headers. CSV whitelist files can be edited directly within the Azure Blob Storage pane or, better, maintained as offline files to be re-uploaded to relevant Azure Storage blobs. 
+
+With the exception of the **process create whitelist**, you can directly copy-paste legitimate Sysmon activity data from Kusto results tables into the applicable CSV whitelist.  
+
+In the **process create whitelist** data can be directly copy pasted from Kusto result tables into the CSV file with the exception of the _process_command_line_ field. Due to issues in the way Sysmon command line data is returned within Kusto result tables all paths entered under this header must be enclosed within single quotes (**'**) as per the example below:
+
+    host,user,process_parent_path,process_path,process_command_line,hash_sha256,reason
+    ,,,,'"C:\Program Files\Microsoft Monitoring Agent\Agent\MonitoringHost.exe" -Embedding',,
+    ,,,,'"C:\windows\system32\cscript.exe" /nologo "MonitorKnowledgeDiscovery.vbs"',,
+
+Failing to enclose path data into single quotes will break Sentinel-ATT&CK queries to the process create whitelist.
