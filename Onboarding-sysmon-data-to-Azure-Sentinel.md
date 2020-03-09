@@ -31,9 +31,7 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
   2. Download the provided [sysmon configuration file](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/sysmonconfig.xml) on the virtual machines to monitor
   3. Load the conguration file by executing the following command within the directory containing _sysmonconfig.xml_ :
 
-      ´´´
-      sysmon -c sysmonconfig.xml
-      ´´´
+        sysmon -c sysmonconfig.xml
 
 - **Step 5: Enable security events**
  
