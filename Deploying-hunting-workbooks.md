@@ -33,4 +33,3 @@ A GIF outlining the process above can be seen at the link below:
 
 ![View GIF](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/docs/upload-workbooks.gif)
 
-In addition to hunting workbooks, you should consider [deploying available Jupyter threat hunting notebooks to your Sentinel workspace](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-Jupyter-hunting-notebooks).
