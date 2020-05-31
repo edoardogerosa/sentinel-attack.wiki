@@ -1,8 +1,8 @@
-The Process GUID drilldown workbook provides insights into all indicators related to the specified process GUID within the specified timespan.
+The Process GUID drilldown tab provides insights into all indicators related to the specified process GUID within the specified timespan.
 
 ![alt text](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/process_guid_drilldown.PNG)
 
-The Process GUID drilldown workbook displays the following tables:
+The Process GUID drilldown tab displays the following tables:
 - A general overview of Sysmon process create activity and associated GUIDs
 - An overview of Sysmon process create activity associated to known ATT&CK techniques and associated GUIDs
 - Grid providing a drilldown into Sysmon activity for the selected GUID
@@ -16,4 +16,4 @@ The Process GUID drilldown workbook displays the following tables:
     - Registry access activity
     - DNS request activity
 
-A higher definition picture of the Process GUID drilldown workbook can be found [here](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/process_guid_drilldown.PNG).
+A higher definition picture of the Process GUID drilldown tab can be found [here](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/docs/process_guid_drilldown.PNG).
