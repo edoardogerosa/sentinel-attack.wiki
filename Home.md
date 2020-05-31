@@ -2,8 +2,6 @@
 
 This wiki is designed to walk you through setting up Sentinel-ATT&CK in your Azure environment. It's meant to be a lightweight step-by-step guide.
 
-This wiki can also be used as a basic "training boot-camp" to get to know Azure Sentinel and it's features.
-
 ## Getting started
 
 Setting up Sentinel ATT&CK on Azure is quick and simple, the following steps must be performed:
@@ -17,4 +15,4 @@ Setting up Sentinel ATT&CK on Azure is quick and simple, the following steps mus
 
 ## Costs
 
-The monthly cost of running Sentinel-ATT&CK - assuming the above instructions are followed and that the default Terraform variables are used in the deployment script - averages at around ~ $10 per month. The bulk of the monthly costs are generated primarily by virtual machine and storage costs. 
+The monthly cost of running the Sentinel-ATT&CK test lab - assuming the above instructions are followed and that the default Terraform variables are used in the deployment script - averages at around ~ $50 per month. The bulk of the monthly costs are generated primarily by virtual machine and storage costs. Costs can be reduced further by consistently destroying the lab every time you log out of Azure to re-deploy it on the next login.
