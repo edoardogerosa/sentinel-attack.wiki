@@ -22,7 +22,7 @@ Whitelisting CSV storage files are located in the [lab/files](https://github.com
 ### Installing whitelisting functions
 The most important step to get the whitelisting solution to work is to install whitelisting functions within your Sentinel environment. These functions act as general "macros" for Sentinel-ATT&CK queries to interrogate the contents of whitelisting files.
 
-The whitelisting functions are located in the [hunting/workbooks/functions](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/workbooks/functions) folder and are distributed as .txt files. Each file contains a whitelisting function. To install the whitelisting functions you must:
+The whitelisting functions are located in the [hunting/functions](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/functions) folder and are distributed as .txt files. Each file contains a whitelisting function. To install the whitelisting functions you must:
 
 1. Open a **New Query** tab in the Sentinel **Logs** page found within the **General** section of the main navigation pane (on the left-hand-side)
 2. Copy paste the query within the .txt files in the query box
