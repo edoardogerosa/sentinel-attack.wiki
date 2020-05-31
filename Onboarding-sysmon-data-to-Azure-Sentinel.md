@@ -71,7 +71,7 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
 
 - **Step 9: Install Sysmon event parser**
   
-  The final step is to install [the parser](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/parsers/Sysmon-OSSEM.txt) to ensure Sysmon events are stored and parsed according to the [OSSEM standard](https://github.com/Cyb3rWard0g/OSSEM) and to allow for compatibility with the repository's [detection rules](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/detections). Ensure that you save the parser as a _Function_ under the _Name_ and _Function Alias_ of "*Sysmon*". It is also advised to store the function under a _Category_ group named sentinel-attack.
+  The final step is to install [the parser](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/parsers/Sysmon-OSSEM.txt) to ensure Sysmon events are stored and parsed according to the [OSSEM standard](https://github.com/Cyb3rWard0g/OSSEM) and to allow for compatibility with the repository's [detection rules](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/detections). Ensure that you save the parser as a _Function_ under the _Name_ and _Function Alias_ of "*Sysmon*". It is also advised to store the function under a _Category_ group named "*sentinel-attack*".
   
   [View demo](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/docs/install-parser.gif)
 
