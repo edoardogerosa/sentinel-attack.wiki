@@ -6,8 +6,8 @@ The terraform script provisions:
 - An Azure Sentinel instance
 - A Windows 10 virtual machine (PC1)
 - A Windows Server 2012 Active Directory domain controller (DC1)
-- Post-deployment scripts to install and configure sysmon on PC1
-- Post-deployment scripts to install and configure Active Directory on DC1
+- Post-deployment scripts to install and configure Sysmon on PC1
+- Post-deployment scripts to install and configure Active Directory plus Sysmon on DC1
 
 ## Set-up
 1. Install/configure/authenticate Terraform following [these Microsoft docs](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/terraform-install-configure).
