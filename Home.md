@@ -4,9 +4,9 @@ This wiki is designed to walk you through setting up Sentinel-ATT&CK in your Azu
 
 ## Getting started
 
-Setting up Sentinel ATT&CK on Azure is quick and simple, the following steps must be performed:
+To set up Sentinel ATT&CK on Azure the following steps must be performed:
 
-1. [Quickly spin-up a test lab on Azure Sentinel](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sentinel-ATT&CK-test-lab) **(Optional)** 
+1. [Quickly spin-up a test lab on Azure Sentinel](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sentinel-ATT&CK-test-lab) **(Optional but recommended)** 
 2. [Deploy Sentinel and onboard Sysmon data](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel)  
 3. [Install the ATT&CK telemetry dashboard](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Installing-the-ATT&CK-telemetry-dashboard)
 4. [Upload selected Kusto queries into Sentinel analytics](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics) **(Optional)**
