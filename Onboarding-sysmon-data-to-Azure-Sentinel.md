@@ -75,4 +75,4 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
   
   [View demo](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/docs/install-parser.gif)
 
-Next, you should [install the ATT&CK telemetry dashboard](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Installing-the-ATT&CK-telemetry-dashboard).
+Next, you should consider deploying either [the Sentinel-ATT&CK analytics](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics) or the [Sysmon threat hunting workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks).
