@@ -41,6 +41,6 @@ The terraform script provisions:
 
 8. The lab can be destroyed at any moment by running the following command:
 
-    ```terraform deploy --var-file="variables.tfvars"```
+    ```terraform destroy --var-file="variables.tfvars"```
 
 As a next step you should [onboard Sysmon data into Sentinel](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Onboarding-sysmon-data-to-Azure-Sentinel). 
