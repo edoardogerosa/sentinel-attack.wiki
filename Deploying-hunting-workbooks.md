@@ -5,30 +5,29 @@ It is recommended to read the [official Microsoft documentation](https://docs.mi
 
 ## Overview
 
-The [hunting/workbooks folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/workbooks) contains eight threat hunting workbooks built to replicate the structure of [Olaf Hartong's](https://github.com/olafhartong) Splunk [ThreatHunting App](https://splunkbase.splunk.com/app/4305/).
+The [hunting folder](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting) contains a Sysmon threat hunting workbook inspired by [Olaf Hartong's](https://github.com/olafhartong) Splunk [ThreatHunting App](https://splunkbase.splunk.com/app/4305/).
 
-The current release contains the following drilldown workbooks:
-- [Trigger overview workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Trigger-overview-workbook)
-- [Computer drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Computer-drilldown-workbook)
-- [File create drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/File-create-drilldown-workbook)
-- [Network connection drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Network-connection-drilldown-workbook)
-- [Pipe name drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Pipe-name-drilldown-workbook)
-- [Process guid drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Process-GUID-drilldown-workbook)
-- [ATT&CK drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/ATT&CK-drilldown-workbook)
-- [User drilldown workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/User-drilldown-workbook)
+The current threat hunting workbook release contains the following tabs:
+- [Trigger overview tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Trigger-overview-tab)
+- [Computer drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Computer-drilldown-tab)
+- [File create drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/File-create-drilldown-tab)
+- [Network connection drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Network-connection-drilldown-tab)
+- [Pipe name drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Pipe-name-drilldown-tab)
+- [Process guid drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Process-GUID-drilldown-tab)
+- [ATT&CK drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/ATT&CK-drilldown-tab)
+- [User drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/User-drilldown-tab)
 
 ### To deploy the included hunting workbooks follow the below steps:
 **Required:** First make sure you have [configured the required whitelisting functions](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Configuring-whitelisting-functions-and-understanding-how-to-use-them) in your Sentinel environment and that you [understand how to use Sentinel-ATT&CK whitelists](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Configuring-whitelisting-functions-and-understanding-how-to-use-them#using-whitelisting-csv-storage-files)
 1. Sign into your [Azure portal](https://portal.azure.com)
 2. Head to the Sentinel blade and then click on workbooks under the Threat Management menu
-3. Download the [ATT&CK trigger overview](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/hunting/workbooks/trigger_overview.json) provided
-4. (**Applicable only to the trigger overview workbook**) Change the {Subscription_Id}, {Resource_group} and {Workspace_name} in the JSON and insert those reflecting your environment
-5. Click Add Workbooks
-6. Click the edit button
-7. Click on the advanced editor button "</>"
-8. Within the Gallery Template type copy-paste the workbook json
-9. Click Apply
-10. Click on the Save button
+3. Download or copy to clipboard the [Sysmon threat hunting workbook JSON](https://github.com/BlueTeamLabs/sentinel-attack/blob/v.1.4.0/hunting/sysmon_threat_hunting.json) provided
+4. Click Add Workbooks
+5. Click the edit button
+6. Click on the advanced editor button "</>"
+7. Within the Gallery Template type copy-paste the workbook json
+8. Click Apply
+9. Click on the Save button
 
 A GIF outlining the process above can be seen at the link below:
 
