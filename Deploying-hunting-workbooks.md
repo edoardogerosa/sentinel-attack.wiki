@@ -25,7 +25,7 @@ The current threat hunting workbook release contains the following tabs:
 4. Click Add Workbooks
 5. Click the edit button
 6. Click on the advanced editor button "</>"
-7. Within the Gallery Template type copy-paste the workbook json
+7. Within the Gallery Template copy-paste the Sysmon threat hunting workbook json
 8. Click Apply
 9. Click on the Save button
 
