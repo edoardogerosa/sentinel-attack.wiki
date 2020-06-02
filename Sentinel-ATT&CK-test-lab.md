@@ -33,11 +33,7 @@ The terraform script provisions:
 
     **Note:** You can safely ignore the deprecation warnings from terraform
 
-7. After deployment, if you intend to keep the lab running for a sustained period of time, you should run the following two clean-up commands:
-    
-    ```terraform destroy -target azurerm_storage_blob.utilsblob```
-
-    ```terraform destroy -target azurerm_storage_blob.adblob```
+7. After deployment, if you intend to keep the lab running for a sustained period of time, you are strongly advised to delete both the *create-ad.ps1* and *install-utilities.ps1* files inside of the *{your_prefix}-store1* blob storage container
 
 8. The lab can be destroyed at any moment by running the following command:
 
