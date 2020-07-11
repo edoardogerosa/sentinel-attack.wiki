@@ -2,11 +2,11 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
 
 - **Step 1: Provision a Windows 10 virtual machine (or machines) in your [Azure environment](https://portal.azure.com).**
   
-  You can follow microsoft's official documentation or use the included terraform [deployment script](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab) to quickly provision a lab. If you use the terraform script create a variables.tfvars file in the root directory, using the [variables.tfvars.txt](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab/variables.tfvars.txt) file as a template and making sure to complete all fields.
+  You can follow microsoft's official documentation or use the included terraform [test lab deployment script](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sentinel-ATT&CK-test-lab) to quickly provision a lab.
 
 - **Step 2: Provision a log analytics workspace**
 
-  **NOTE:** If during step 1 you have deployed your lab using the included terraform [deployment script](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab) you can skip this step.
+  **NOTE:** If you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide you can skip this step.
   
   The second step is to provision a log analytics workspace into which an Azure Sentinel will be deployed
   
@@ -15,7 +15,7 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
 
 - **Step 3: Deploy an Azure Sentinel instance**
 
-  **NOTE:** If during step 1 you have deployed your lab using the included terraform [deployment script](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab) you can skip this step.
+  **NOTE:** If you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide you can skip this step.
 
   The third step is to deploy the Azure Sentinel SIEM instance
   
@@ -23,7 +23,7 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
 
 - **Step 4: Install Sysmon and load the provided sysmon configuration file on virtual machines**
 
-  **NOTE:** If during step 1 you have deployed your lab using the included terraform [deployment script](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab) you can skip this step.
+  **NOTE:** If you followed the guidance in step 1 you can skip this step.
   
   In order for the virtual machines in your lab/network to send the correct data to Sentinel you must:
 
@@ -60,6 +60,8 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
 
 
 - **Step 8: Check Sysmon data transmission**
+
+  **NOTE:** If you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide you can skip this step.
   
   The eighth step is to check that sysmon data is correctly being forwarded to sentinel, the following Kusto Query can be run to verify the correct transmission of sysmon data:
 
@@ -70,9 +72,11 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
   [View demo](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/docs/data-test.gif)
 
 - **Step 9: Install Sysmon event parser**
+
+  **NOTE:** If you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide you can skip this step.
   
   The final step is to install [the parser](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/parser/Sysmon-OSSEM.txt) to ensure Sysmon events are stored and parsed according to the [OSSEM standard](https://github.com/Cyb3rWard0g/OSSEM) and to allow for compatibility with the repository's [detection rules](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/detections). Ensure that you save the parser as a _Function_ under the _Name_ and _Function Alias_ of "*Sysmon*". It is also advised to store the function under a _Category_ group named "*sentinel-attack*".
   
   [View demo](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/docs/install-parser.gif)
 
-Next, you should consider deploying either [the Sentinel-ATT&CK analytics](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics) or the [Sysmon threat hunting workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks).
+Next, unless you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide,  you should consider deploying either the [Sysmon threat hunting workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks) or [Sentinel-ATT&CKßs analytics rules](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics).
