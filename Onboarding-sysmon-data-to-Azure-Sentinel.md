@@ -47,7 +47,7 @@ This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. 
     - Microsoft-Windows-WMI-Activity/Operational
     - System
 
-  **Note that _Microsoft-Windows-Sysmon/Operational_ does not appear in the drop down menu. You must hit enter after inputting the data source to add it to the list**
+  **Note that _Microsoft-Windows-Sysmon/Operational_ does not appear in the drop down menu. You must hit enter after inputting the data source to add it to the list. Once done make sure to click the _Save_ button in order to activate the collection of the correct event logs**
   
   [View demo](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/docs/enable-event-logs.gif)
 
