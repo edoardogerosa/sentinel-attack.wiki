@@ -23,19 +23,21 @@ The terraform script provisions:
 
 4. Add administrator username, password and lab domain to the [install-utilities.ps1](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/files/install-utilities.ps1) script
 
-5. Run the following command:
+5. Open your favourite terminal and change directory (cd) into the [lab](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/lab) folder
+
+6. Run the following command:
 
     ```terraform init```
 
-6. Run the following command:
+7. Run the following command:
 
     ```terraform apply --var-file="variables.tfvars"```
 
     **Note:** You can safely ignore the deprecation warnings from terraform
 
-7. After deployment, if you intend to keep the lab running for a sustained period of time, you are strongly advised to delete both the *create-ad.ps1* and *install-utilities.ps1* files inside of the *{your_prefix}-store1* blob storage container
+8. After deployment, if you intend to keep the lab running for a sustained period of time, you are strongly advised to delete both the *create-ad.ps1* and *install-utilities.ps1* files inside of the *{your_prefix}-store1* blob storage container
 
-8. The lab can be destroyed at any moment by running the following command:
+9. The lab can be destroyed at any moment by running the following command:
 
     ```terraform destroy --var-file="variables.tfvars"```
 
