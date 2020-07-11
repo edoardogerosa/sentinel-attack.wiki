@@ -18,6 +18,9 @@ The current threat hunting workbook release contains the following tabs:
 - [User drilldown tab](https://github.com/BlueTeamLabs/sentinel-attack/wiki/User-drilldown-tab)
 
 ### To deploy the included hunting workbooks follow the below steps:
+
+**NOTE:** If you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide you can skip the below steps as the Sysmon threat hunting workbook will have already be deployed.
+
 **Required:** First make sure you have [configured the required whitelisting functions](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Configuring-whitelisting-functions-and-understanding-how-to-use-them) in your Sentinel environment and that you [understand how to use Sentinel-ATT&CK whitelists](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Configuring-whitelisting-functions-and-understanding-how-to-use-them#using-whitelisting-csv-storage-files)
 1. Sign into your [Azure portal](https://portal.azure.com)
 2. Head to the Sentinel blade and then click on workbooks under the Threat Management menu
