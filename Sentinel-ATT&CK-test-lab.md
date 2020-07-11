@@ -19,6 +19,8 @@ The terraform script provisions:
     - To define workstation and server accounts
     - To define workstation and server names, vm sizes and image configurations
 
+    Take care to ensure that the [prefix value](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/variables.tfvars.txt#L9) used in the _variables.tfvars_ file is **identical** to the resource group name within which you have deployed Sentinel-ATT&CK otherwise you won't be able to connect the lab's virtual machines to your Sentinel-ATT&CK instance. 
+
 3. Add administrator password, lab domain and lab netbios name to your [create-ad.ps1](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/files/create-ad.ps1) script
 
 4. Add administrator username, password and lab domain to the [install-utilities.ps1](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/files/install-utilities.ps1) script
