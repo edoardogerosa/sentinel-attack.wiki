@@ -2,7 +2,7 @@ If you deploy Sentinel-ATT&CK's Sysmon Threat Hunting workbook via Azure Sentine
 
 1. Click on the deployment button below:
 
-    [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https%3A%2F%2Fraw.githubusercontent.com%2FBlueTeamLabs%2Fsentinel-attack%2Fmaster%2Fdeployment%2Fgallery.azuredeploy.json)
+    [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FBlueTeamLabs%2Fsentinel-attack%2Fmaster%2Fdeployment%2Fgallery.azuredeploy.json)
 
 2. You will be redirected to a _custom deployment_ page. Within the _Basics_ section, click on the _Resource group_ drop-down list and select the resource group within which your Sentinel instance is deployed. Additionally, within the _Settings_ section, fill in the _Workspace_name_ parameter making sure to add the exact workspace name of the underlying log analytics workspace of your Sentinel instance. Accept the terms and conditions and click the _Purchase_ button. Sentinel-ATT&CK will be automatically deployed for you. 
 
