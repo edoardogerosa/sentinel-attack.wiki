@@ -4,6 +4,8 @@ This wiki provides instructions to deploy and use Sentinel-ATT&CK in your Azure 
 
 ## Getting started
 
+**Note:** If you deployed the Sysmon Threat Hunting workbook via Sentinel's standard workbooks gallery please execute the steps in the [workbook post-deployment configuration guide](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sysmon-Threat-Hunting-workbook---post-deployment-configuration) rather than the steps below.
+
 To set-up Sentinel-ATT&CK on Azure you must have [created a resource group](https://www.juniper.net/documentation/en_US/vsrx/topics/task/multi-task/security-vsrx-azure-marketplace-resource-group.html). Make sure that the resoure group name is no longer than 10 characters and consists only of lowercase letters and numbers. When the necessary resource group has been deployed follow the steps below:
 
 1. Click on the deployment button below:
