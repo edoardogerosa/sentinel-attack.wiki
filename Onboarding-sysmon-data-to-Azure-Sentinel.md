@@ -1,6 +1,8 @@
 This is a quick, super terse guide to onboarding Sysmon data to Azure Sentinel. At the end of this guide you'll have a basic, yet functioning Sentinel lab to test out the [detection rules](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/detections) provided in this repository.
 
-**Note:** If you've been redirected to this page after deploying the Sysmon Threat Hunting workbook via Sentinel's standard workbooks gallery please execute the steps in the [workbook post-deployment configuration guide](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sysmon-Threat-Hunting-workbook---post-deployment-configuration) before onboarding Sysmon data to your Azure Sentinel instance.  
+**Note:** If you've been redirected to this page after deploying the Sysmon Threat Hunting workbook via Sentinel's standard workbooks gallery please execute the steps in the [workbook post-deployment configuration guide](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Sysmon-Threat-Hunting-workbook---post-deployment-configuration) before onboarding Sysmon data to your Azure Sentinel instance.
+
+To onboard Sysmon data to Azure Sentinel follow the steps below:
 
 - **Step 1: Provision a Windows 10 virtual machine (or machines) in your [Azure environment](https://portal.azure.com).**
   
