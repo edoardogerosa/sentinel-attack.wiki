@@ -5,7 +5,7 @@ Sentinel-ATT&CK's whitelisting solution relies on two components:
 
 **1. Whitelist CSV storage files**: to store legitimate processes to be excluded from query results
 
-**2. Whitelisting functions**: that allow Sentinel-ATT&CK workbooks to query CSV storage files 
+**2. Whitelisting functions**: that allow Sentinel-ATT&CK workbooks to query CSV storage files. The whitelisting functions are automatically provisioned within the Sysmon threat hunting workbook. 
 
 In order for Sentinel-ATT&CK's dashboards and workbooks to function properly both components must be installed.
 
@@ -18,26 +18,6 @@ Whitelisting CSV storage files are located in the [lab/files](https://github.com
 1. Deploy an Azure Storage Account within the Resource Group of your Sentinel instance
 2. Deploy an Azure Storage Container within the freshly deployed Storage Account
 3. Upload all .csv files in the [lab/files](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/lab/files) folder into the deployed Azure Storage Container
-
-### Installing whitelisting functions
-The most important step to get the whitelisting solution to work is to install whitelisting functions within your Sentinel environment. These functions act as general "macros" for Sentinel-ATT&CK queries to interrogate the contents of whitelisting files.
-
-The whitelisting functions are located in the [hunting/functions](https://github.com/BlueTeamLabs/sentinel-attack/tree/master/hunting/functions) folder and are distributed as .txt files. Each file contains a whitelisting function. To install the whitelisting functions you must:
-
-1. Open a **New Query** tab in the Sentinel **Logs** page found within the **General** section of the main navigation pane (on the left-hand-side)
-2. Copy paste the query within the .txt files in the query box
-3. Open the Azure Storage Container listing all of the whitelist CSV storage files
-4. Select the CSV storage file named after the function you are installing (i.e. _dns_whitelist.txt_ > _dns_whitelist.csv_)
-5. Within the Blob configuration menu that opens, you must select the **Generate SAS** option
-6. Select a start and expiry date/time (making sure the time is as far apart as possible)
-7. Click **Generate SAS token and URL**
-8. Copy the URL within the **Blob SAS URL** box
-9. Go back to the Sentinel **Logs** page containing the copy-pasted whitelisting function from the .txt file
-10. Replace the bracketed section in the query ("{your_sas_token}") with the Blob SAS URL you just generated
-11. Click the **Run** button on the **New Query** tab to test the function. If all works you should get an empty table back on the Log results pane.
-12. Click the Save button on the **New Query** tab toolbar, making sure to save the query snippet as a **Function** and to set the name and function alias identical to the name of the .csv and .txt file (i.e. _dns_whitelist.txt_ / _dns_whitelist.csv_ > dns_whitelist)
-
-**The process must be repeated for each file in the functions folder and must precisely follow the instructions detailed above. Any deviation from the instructions above will break Sentinel-ATT&CK's whitelisting functionality**
 
 ### Using whitelisting CSV storage files
 Once all of the installation steps above have been completed you will be able to use whitelisting files to exclude legitimate processes from Sentinel-ATT&CK queries.
