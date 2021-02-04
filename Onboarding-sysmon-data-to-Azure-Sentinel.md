@@ -83,4 +83,4 @@ To onboard Sysmon data to Azure Sentinel follow the steps below:
   
   [View demo](https://github.com/BlueTeamToolkit/sentinel-attack/tree/master/docs/install-parser.gif)
 
-Next, unless you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide,  you should consider deploying either the [Sysmon threat hunting workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks) or [Sentinel-ATT&CKßs analytics rules](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics).
+Next, unless you have already deployed Sentinel-ATT&CK by following the [getting started](https://github.com/BlueTeamLabs/sentinel-attack/wiki#getting-started) guide,  you should consider deploying either the [Sysmon threat hunting workbook](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-hunting-workbooks) or [Sentinel-ATT&CKs analytics rules](https://github.com/BlueTeamLabs/sentinel-attack/wiki/Deploying-sentinel-ATT&CK-analytics).
