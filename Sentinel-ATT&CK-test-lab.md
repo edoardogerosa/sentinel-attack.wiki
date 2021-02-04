@@ -14,9 +14,9 @@ The terraform script provisions:
 2. Create a _variables.tfvars_ file in the lab directory, using the [_variables.tfvars.txt_](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab/variables.tfvars.txt) file as a template and making sure to complete all fields. 
 
     **The _variables.tfvars_ file is the heart of the terraform playbook** and it allows:
-    - To specify authentication credentials (the file is ignored by git)
-    - To define the target resource group, active directory domain and provisioning location (eg. west us)
-    - To define workstation and DC server accounts
+    - To specify Azure authentication credentials (the file is ignored by git)
+    - To define the target resource group, active directory domain name and provisioning location (eg. west us)
+    - To define workstation and DC server account credentials
     - To define workstation and DC server names, vm sizes and image configurations
 
     Take care to ensure that the [resource_group_name value](https://github.com/BlueTeamLabs/sentinel-attack/blob/master/lab/variables.tfvars.txt#L9) used in the _variables.tfvars_ file is **identical** to the target resource group name within which you have deployed Sentinel-ATT&CK otherwise you won't be able to connect the lab's virtual machines to your Sentinel-ATT&CK instance. 
