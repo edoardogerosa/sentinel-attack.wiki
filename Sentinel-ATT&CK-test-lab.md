@@ -13,8 +13,8 @@ The terraform script provisions:
 1. Install/configure/authenticate Terraform following [these Microsoft docs](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/terraform-install-configure).
 2. Create a _variables.tfvars_ file in the lab directory, using the [_variables.tfvars.txt_](https://github.com/BlueTeamToolkit/sentinel-attack/blob/master/lab/variables.tfvars.txt) file as a template and making sure to complete all fields. 
 
-    **The _variables.tfvars_ file is the heart of the terraform playbook** and it allows:
-    - To specify Azure authentication credentials (the file is ignored by git)
+    **The _variables.tfvars_ file is the heart of the terraform playbook**. It is ignored by Git, ensuring that all sensitive information remains stored on your device, and it allows:
+    - To specify Azure authentication credentials
     - To define the target resource group, active directory domain name and provisioning location (eg. west us)
     - To define workstation and DC server account credentials
     - To define workstation and DC server names, vm sizes and image configurations
